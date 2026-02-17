@@ -1,0 +1,159 @@
+.blog-form-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.blog-form-card {
+  padding: 2.5rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background-color: #fff;
+  animation: slideIn 0.3s ease;
+}
+
+.blog-form-card h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.blog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #000;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.75rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+.form-group input.error,
+.form-group textarea.error {
+  border-color: #d32f2f;
+}
+
+.form-group textarea {
+  min-height: 300px;
+  line-height: 1.6;
+  padding: 1rem;
+}
+
+.error-text {
+  color: #d32f2f;
+  font-size: 0.85rem;
+  margin-top: -0.3rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-start;
+  padding-top: 1rem;
+}
+
+.submit-button,
+.cancel-button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.submit-button {
+  background-color: #000;
+  color: #fff;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #333;
+}
+
+.cancel-button {
+  background-color: #f7f7f7;
+  color: #000;
+  border: 1px solid #e5e5e5;
+}
+
+.cancel-button:hover:not(:disabled) {
+  background-color: #e5e5e5;
+}
+
+.submit-button:disabled,
+.cancel-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blog-form-container {
+    padding: 1rem;
+  }
+
+  .blog-form-card {
+    padding: 1.5rem;
+  }
+
+  .blog-form-card h1 {
+    font-size: 1.7rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .submit-button,
+  .cancel-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .blog-form-card {
+    padding: 1.25rem;
+    border-radius: 6px;
+  }
+
+  .blog-form-card h1 {
+    font-size: 1.5rem;
+  }
+
+  .form-group textarea {
+    min-height: 200px;
+  }
+}
